@@ -1,0 +1,6 @@
+# CVI — keep weights and checkpoints out of Git
+cvi/weights/
+cvi/checkpoints/
+vision/data/
+vision/checkpoints/
+vision/crates/**/target/
