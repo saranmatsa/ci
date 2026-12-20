@@ -1,0 +1,21 @@
+# CVI Rust workspace — all crates live under vision/crates/
+# Root package is intentionally absent; this is a virtual workspace.
+
+[workspace]
+resolver = "2"
+members = [
+    "vision-math",
+]
+
+[workspace.profile.release]
+opt-level = 3
+lto = true
+
+[workspace.dependencies]
+# Minimal, purposeful dependencies. CVI builds its own neural architectures;
+# no external model weights or networking stacks are assumed.
+nalgebra = { version = "0.33", default-features = false, features = ["serde"] }
+uuid = { version = "1.11", features = ["v4"] }
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+thiserror = "2"
+serde = { version = "1", features = ["derive"] }
