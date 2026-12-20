@@ -1,0 +1,22 @@
+[package]
+name = "vision-math"
+version = "0.1.0"
+edition = "2021"
+description = "CVI mathematical engine: linear algebra, 3D geometry, coordinate frames, pose types, timestamped state."
+authors = ["saranmatsa"]
+license = "MIT"
+repository = "https://github.com/saranmatsa/ci"
+readme = "../../README.md"
+
+[dependencies]
+nalgebra = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+thiserror = { workspace = true }
+serde = { workspace = true }
+
+[dev-dependencies]
+approx = "0.5"
+
+[lib]
+path = "src/lib.rs"
